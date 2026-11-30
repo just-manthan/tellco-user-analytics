@@ -1,0 +1,56 @@
+variable,dtype,n_unique,example
+Bearer Id,str,134709,13114483460844900352
+Start,datetime64[us],111881,2019-04-04 12:01:18
+Start ms,float64,1000,770.0
+End,datetime64[us],100962,2019-04-25 14:35:31
+End ms,float64,1000,662.0
+Dur. (ms),float64,89525,1823652.0
+IMSI,float64,107265,208201448079117.0
+MSISDN/Number,float64,106856,33664962239.0
+IMEI,float64,107270,35521209507511.0
+Last Location Name,str,45547,9164566995485190
+Avg RTT DL (ms),float64,2130,42.0
+Avg RTT UL (ms),float64,722,5.0
+Avg Bearer TP DL (kbps),float64,41753,23.0
+Avg Bearer TP UL (kbps),float64,14528,44.0
+TCP DL Retrans. Vol (Bytes),float64,54399,19520.0
+TCP UL Retrans. Vol (Bytes),float64,35120,7230.0
+DL TP < 50 Kbps (%),float64,100,100.0
+50 Kbps < DL TP < 250 Kbps (%),float64,84,0.0
+250 Kbps < DL TP < 1 Mbps (%),float64,73,0.0
+DL TP > 1 Mbps (%),float64,85,0.0
+UL TP < 10 Kbps (%),float64,98,100.0
+10 Kbps < UL TP < 50 Kbps (%),float64,85,0.0
+50 Kbps < UL TP < 300 Kbps (%),float64,68,0.0
+UL TP > 300 Kbps (%),float64,63,0.0
+HTTP DL (Bytes),float64,63527,230583.0
+HTTP UL (Bytes),float64,59942,25427.0
+Activity Duration DL (ms),float64,102560,37624.0
+Activity Duration UL (ms),float64,106292,38787.0
+Dur. (ms).1,float64,122871,1823652892.0
+Handset Manufacturer,str,170,Samsung
+Handset Type,str,1396,Samsung Galaxy A5 Sm-A520F
+Nb of sec with 125000B < Vol DL,float64,6458,485.0
+Nb of sec with 1250B < Vol UL < 6250B,float64,3398,3.0
+Nb of sec with 31250B < Vol DL < 125000B,float64,5755,1.0
+Nb of sec with 37500B < Vol UL,float64,1104,24.0
+Nb of sec with 6250B < Vol DL < 31250B,float64,6172,2.0
+Nb of sec with 6250B < Vol UL < 37500B,float64,1710,4.0
+Nb of sec with Vol DL < 6250B,float64,22270,213.0
+Nb of sec with Vol UL < 1250B,float64,22976,214.0
+Social Media DL (Bytes),float64,146856,1545765.0
+Social Media UL (Bytes),float64,59078,24420.0
+Google DL (Bytes),float64,149024,1634479.0
+Google UL (Bytes),float64,147267,1271433.0
+Email DL (Bytes),float64,146916,3563542.0
+Email UL (Bytes),float64,138699,137762.0
+Youtube DL (Bytes),float64,149547,15854611.0
+Youtube UL (Bytes),float64,149477,2501332.0
+Netflix DL (Bytes),float64,149518,8198936.0
+Netflix UL (Bytes),float64,149490,9656251.0
+Gaming DL (Bytes),float64,149983,278082303.0
+Gaming UL (Bytes),float64,149316,14344150.0
+Other DL (Bytes),float64,149986,171744450.0
+Other UL (Bytes),float64,149284,8814393.0
+Total UL (Bytes),float64,149728,36749741.0
+Total DL (Bytes),float64,149987,308879636.0

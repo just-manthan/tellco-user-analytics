@@ -1,0 +1,47 @@
+column,outliers,outlier_pct
+Avg Bearer TP UL (kbps),4269,2.85
+Nb of sec with Vol UL < 1250B,3685,2.46
+Activity Duration DL (ms),3558,2.37
+DL TP < 50 Kbps (%),3467,2.31
+DL TP > 1 Mbps (%),3464,2.31
+50 Kbps < DL TP < 250 Kbps (%),3462,2.31
+250 Kbps < DL TP < 1 Mbps (%),3147,2.1
+Nb of sec with Vol DL < 6250B,2995,2.0
+Avg Bearer TP DL (kbps),2983,1.99
+Activity Duration UL (ms),2958,1.97
+Dur. (ms),2214,1.48
+Dur. (ms).1,2214,1.48
+UL TP < 10 Kbps (%),2199,1.47
+10 Kbps < UL TP < 50 Kbps (%),2018,1.35
+Nb of sec with 31250B < Vol DL < 125000B,1129,0.75
+Nb of sec with 125000B < Vol DL,1122,0.75
+Nb of sec with 6250B < Vol DL < 31250B,1044,0.7
+50 Kbps < UL TP < 300 Kbps (%),1029,0.69
+UL TP > 300 Kbps (%),749,0.5
+Avg RTT DL (ms),717,0.48
+Avg RTT UL (ms),677,0.45
+Nb of sec with 1250B < Vol UL < 6250B,616,0.41
+TCP DL Retrans. Vol (Bytes),416,0.28
+HTTP UL (Bytes),394,0.26
+Nb of sec with 6250B < Vol UL < 37500B,346,0.23
+HTTP DL (Bytes),314,0.21
+Nb of sec with 37500B < Vol UL,130,0.09
+Total UL (Bytes),55,0.04
+TCP UL Retrans. Vol (Bytes),55,0.04
+Start ms,0,0.0
+End ms,0,0.0
+Social Media DL (Bytes),0,0.0
+Google DL (Bytes),0,0.0
+Social Media UL (Bytes),0,0.0
+Email DL (Bytes),0,0.0
+Email UL (Bytes),0,0.0
+Youtube DL (Bytes),0,0.0
+Google UL (Bytes),0,0.0
+Youtube UL (Bytes),0,0.0
+Netflix DL (Bytes),0,0.0
+Gaming DL (Bytes),0,0.0
+Netflix UL (Bytes),0,0.0
+Gaming UL (Bytes),0,0.0
+Other DL (Bytes),0,0.0
+Other UL (Bytes),0,0.0
+Total DL (Bytes),0,0.0

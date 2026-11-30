@@ -1,0 +1,7 @@
+feature,importance
+sessions_frequency,0.32283372968507795
+avg_rtt_ms,0.262070524945728
+session_total_traffic_bytes,0.196167217862625
+avg_tcp_retrans_bytes,0.15971540767010903
+session_duration_ms,0.04117313093837891
+avg_throughput_kbps,0.01803998889808124

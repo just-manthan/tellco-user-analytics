@@ -1,0 +1,15 @@
+.git
+.github
+**/__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.coverage
+coverage.xml
+data/raw
+tests
+docs
+reports
+*.egg-info
+dist
+build

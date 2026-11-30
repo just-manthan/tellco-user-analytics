@@ -1,0 +1,56 @@
+column,dtype,missing,missing_pct
+Nb of sec with 37500B < Vol UL,float64,130254,86.84
+Nb of sec with 6250B < Vol UL < 37500B,float64,111843,74.56
+Nb of sec with 125000B < Vol DL,float64,97538,65.02
+TCP UL Retrans. Vol (Bytes),float64,96649,64.43
+Nb of sec with 31250B < Vol DL < 125000B,float64,93586,62.39
+Nb of sec with 1250B < Vol UL < 6250B,float64,92894,61.93
+Nb of sec with 6250B < Vol DL < 31250B,float64,88317,58.88
+TCP DL Retrans. Vol (Bytes),float64,88146,58.76
+HTTP UL (Bytes),float64,81810,54.54
+HTTP DL (Bytes),float64,81474,54.32
+Avg RTT DL (ms),float64,27829,18.55
+Avg RTT UL (ms),float64,27812,18.54
+Last Location Name,str,1153,0.77
+MSISDN/Number,float64,1066,0.71
+Nb of sec with Vol UL < 1250B,float64,793,0.53
+UL TP < 10 Kbps (%),float64,792,0.53
+10 Kbps < UL TP < 50 Kbps (%),float64,792,0.53
+UL TP > 300 Kbps (%),float64,792,0.53
+50 Kbps < UL TP < 300 Kbps (%),float64,792,0.53
+Nb of sec with Vol DL < 6250B,float64,755,0.5
+DL TP > 1 Mbps (%),float64,754,0.5
+DL TP < 50 Kbps (%),float64,754,0.5
+250 Kbps < DL TP < 1 Mbps (%),float64,754,0.5
+50 Kbps < DL TP < 250 Kbps (%),float64,754,0.5
+IMEI,float64,572,0.38
+Handset Manufacturer,str,572,0.38
+Handset Type,str,572,0.38
+IMSI,float64,570,0.38
+End,datetime64[us],1,0.0
+Dur. (ms),float64,1,0.0
+Start,datetime64[us],1,0.0
+Total DL (Bytes),float64,1,0.0
+Avg Bearer TP DL (kbps),float64,1,0.0
+Start ms,float64,1,0.0
+Avg Bearer TP UL (kbps),float64,1,0.0
+End ms,float64,1,0.0
+Activity Duration UL (ms),float64,1,0.0
+Activity Duration DL (ms),float64,1,0.0
+Dur. (ms).1,float64,1,0.0
+Total UL (Bytes),float64,1,0.0
+Bearer Id,str,0,0.0
+Social Media DL (Bytes),float64,0,0.0
+Social Media UL (Bytes),float64,0,0.0
+Email DL (Bytes),float64,0,0.0
+Email UL (Bytes),float64,0,0.0
+Google DL (Bytes),float64,0,0.0
+Google UL (Bytes),float64,0,0.0
+Youtube UL (Bytes),float64,0,0.0
+Youtube DL (Bytes),float64,0,0.0
+Netflix DL (Bytes),float64,0,0.0
+Netflix UL (Bytes),float64,0,0.0
+Gaming UL (Bytes),float64,0,0.0
+Gaming DL (Bytes),float64,0,0.0
+Other UL (Bytes),float64,0,0.0
+Other DL (Bytes),float64,0,0.0

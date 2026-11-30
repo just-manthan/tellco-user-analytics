@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-30T16:02:09+00:00",
+  "data_source": "telcom_data.xlsx",
+  "is_synthetic": false,
+  "n_sessions_raw": 150001,
+  "n_sessions_clean": 148935,
+  "n_users": 106856,
+  "total_data_tb": 73.83341061527656,
+  "avg_sessions_per_user": 1.393791644830426,
+  "top_handset": "Huawei B528S-23A",
+  "top_manufacturers": [
+    "Apple",
+    "Samsung",
+    "Huawei"
+  ],
+  "top3_manufacturer_share_pct": 90.25,
+  "handset_recommendation": "Apple, Samsung, Huawei account for 90.2% of all sessions. The single most used device is the Huawei B528S-23A. Marketing should prioritise device-bundled data plans and co-promotions with Apple and Samsung, and target owners of older handsets with upgrade offers, since newer devices unlock higher-throughput (and higher-revenue) data use. The Huawei B528S-23A is a 4G home router, so TellCo should also market a fixed-wireless home-broadband plan around it.",
+  "top3_apps": [
+    "Gaming",
+    "Other",
+    "Youtube"
+  ],
+  "volume_consistency": {
+    "app_volume_bytes": 136557020955114.0,
+    "total_volume_bytes": 73833410615276.56,
+    "ratio_app_to_total": 1.8495288219403963
+  },
+  "pca_interpretation": [
+    "PC1 explains 70.7% and PC2 5.9% of the variance (76.6% together).",
+    "Only 3 components keep 80% of the variance, so the 7 app volumes can be compressed to a few PCs for modelling with little information loss.",
+    "PC1 is an overall 'how much data does this user consume' axis (all apps load with the same sign), driven mostly by Youtube, Netflix, Google.",
+    "PC2 mainly separates Gaming from Other usage \u2013 a 'type of usage' axis useful for tailoring bundles."
+  ],
+  "engagement_optimal_k": 3,
+  "engagement_cluster_sizes": {
+    "Low engagement": 80812,
+    "Medium engagement": 21947,
+    "High engagement": 4097
+  },
+  "experience_cluster_sizes": {
+    "Average experience": 80156,
+    "Good experience": 24530,
+    "Poor experience": 2170
+  },
+  "satisfaction_cluster_summary": [
+    {
+      "satisfaction_cluster": 0,
+      "users": 97747,
+      "avg_satisfaction_score": 12.995695711289986,
+      "avg_experience_score": 23.44873972351527,
+      "avg_engagement_score": 2.5426516990647023
+    },
+    {
+      "satisfaction_cluster": 1,
+      "users": 9109,
+      "avg_satisfaction_score": 19.008731361349557,
+      "avg_experience_score": 23.57156942623806,
+      "avg_engagement_score": 14.445893296461055
+    }
+  ],
+  "best_model": "gradient_boosting",
+  "model_results": [
+    {
+      "model": "gradient_boosting",
+      "train_rmse": 0.17012034298075343,
+      "train_mae": 0.1063202943990803,
+      "train_r2": 0.9964172178952351,
+      "test_rmse": 0.19126725649188614,
+      "test_mae": 0.10948558038998187,
+      "test_r2": 0.9952107244879912
+    },
+    {
+      "model": "random_forest",
+      "train_rmse": 0.24804457572568314,
+      "train_mae": 0.1801396924522805,
+      "train_r2": 0.9923832909626933,
+      "test_rmse": 0.2890435078897373,
+      "test_mae": 0.1970904247023441,
+      "test_r2": 0.9890625771407737
+    },
+    {
+      "model": "linear_regression",
+      "train_rmse": 1.1655390697357113,
+      "train_mae": 0.7263761944280253,
+      "train_r2": 0.8318249486216014,
+      "test_rmse": 1.1329125110405402,
+      "test_mae": 0.7201953203533885,
+      "test_r2": 0.8319721346292296
+    }
+  ],
+  "exported": {
+    "csv": "/home/claude/tellco-user-analytics/artifacts/satisfaction/final_user_scores.csv",
+    "db": "/home/claude/tellco-user-analytics/artifacts/satisfaction/tellco.db"
+  },
+  "runtime_s": 55.1
+}

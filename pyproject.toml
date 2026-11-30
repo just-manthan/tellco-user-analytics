@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tellco-user-analytics"
+version = "1.0.0"
+description = "User overview, engagement, experience and satisfaction analytics for TellCo xDR telecom data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Manthan Desai" }]
+keywords = ["telecom", "xdr", "user-analytics", "clustering", "streamlit", "mlflow"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "openpyxl>=3.1",
+    "pyarrow>=14",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.30", "plotly>=5.18"]
+tracking = ["mlflow>=2.10"]
+mysql = ["sqlalchemy>=2.0", "pymysql>=1.1"]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "ruff>=0.4", "matplotlib>=3.7"]
+all = ["tellco-user-analytics[dashboard,tracking,mysql,dev]"]
+
+[project.scripts]
+tellco = "tellco.cli:main"
+
+[project.urls]
+Repository = "https://github.com/just-manthan/tellco-user-analytics"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --cov=tellco --cov-report=term-missing"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::ResourceWarning"]
+
+[tool.coverage.run]
+source = ["tellco"]
+omit = ["*/__main__.py"]
+
+[tool.coverage.report]
+fail_under = 85
+show_missing = true
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/make_slides.py" = ["B008"]

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+mlruns/
+
+# Data – the raw TellCo extract is confidential and large
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Large local outputs (summary tables, models & tracking logs ARE committed)
+artifacts/tracking/mlflow.db
+artifacts/satisfaction/tellco.db
+
+.DS_Store
+.env
+feature_store/*.db
+reports/*.pdf
+artifacts/models/random_forest.joblib

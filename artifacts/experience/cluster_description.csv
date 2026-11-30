@@ -1,0 +1,4 @@
+experience_cluster,experience_level,users,avg_tcp_retrans_bytes,avg_rtt_ms,avg_throughput_kbps,description
+0,Poor experience,2170,7812650.7742007105,813.9521404542504,8037.378413854917,"Low throughput, high latency (rtt), low tcp retransmission"
+1,Average experience,80156,19010088.920347806,82.08656790947683,2658.0754986755355,"Low throughput, average latency (rtt), average tcp retransmission"
+2,Good experience,24530,6823453.115732637,97.45605925258035,38061.3642827094,"High throughput, average latency (rtt), low tcp retransmission"
