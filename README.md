@@ -16,6 +16,8 @@ record)** data and answers that question through four analyses:
 | 3 | **User experience** | How good is the network experience (TCP, RTT, throughput) per customer and handset? |
 | 4 | **User satisfaction** | How satisfied is each customer, and can we predict it? |
 
+**🔗 Live dashboard:** https://tellco-user-analytics-foznlzehwzghbu3nqyxa2t.streamlit.app
+
 It ships as an installable Python package with a Streamlit dashboard, a versioned feature store, MLflow
 model tracking, unit tests (≈99 % coverage), GitHub Actions CI/CD and a Dockerfile.
 
